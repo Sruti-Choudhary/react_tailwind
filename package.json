@@ -1,0 +1,23 @@
+{
+  "name": "react_practice",
+  "version": "1.0.0",
+  "main": "text.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sruti-Choudhary/react_tailwind.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Sruti-Choudhary/react_tailwind/issues"
+  },
+  "homepage": "https://github.com/Sruti-Choudhary/react_tailwind#readme",
+  "description": "",
+  "dependencies": {
+    "styled-components": "^6.1.19"
+  }
+}
