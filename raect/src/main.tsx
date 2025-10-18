@@ -13,6 +13,7 @@ import './index.css'
 //import MainRouter from './MainRouter.tsx';
 //import App from './App.tsx';
 import Git from './git.tsx';
+//import DropoutApp from './dropout/DropoutApp';
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
@@ -29,8 +30,10 @@ createRoot(document.getElementById('root')!).render(
   {/*    <MainRouter/> />
     <App /> 
       {/*<Home /> */}
-     <Git />
-     
-     </StrictMode>,
+    
+     {/*<DropoutApp />*/}
+      <Git /> 
+    </StrictMode>,
 );
+
 

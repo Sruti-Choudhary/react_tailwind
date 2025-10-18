@@ -15,7 +15,7 @@ export function Homee() {
         />
         <Link to={"/users/" + userName}>
           <button
-            className="bg-blue-700 text-white rounded-xl p-4 text-sm px-8 hover:bg-blue-800 disabled:opacity-50"
+            className="bg-black text-white rounded-xl p-4 text-sm px-8 hover:bg-gray-900 disabled:opacity-50"
             disabled={!userName}
           >
             Search
